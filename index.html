@@ -1,1 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SonicStack | Track Data & Plugin Credits</title>
+    <style>
+        :root {
+            --primary-orange: #FF6600;
+            --light-bg: #FFFFFF;
+            --text-dark: #333333;
+            --gray-light: #f4f4f4;
+        }
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-bg);
+        }
+
+        /* --- Navigation --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            border-bottom: 2px solid var(--gray-light);
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-orange);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            padding: 80px 5%;
+            text-align: center;
+            background: linear-gradient(180deg, #fff7f2 0%, #ffffff 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .search-container {
+            margin: 30px auto;
+            max-width: 600px;
+            display: flex;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid var(--gray-light);
+            border-radius: 8px 0 0 8px;
+            outline: none;
+        }
+
+        .btn-main {
+            background-color: var(--primary-orange);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 0 8px 8px 0;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-main:hover {
+            background-color: #e65c00;
+        }
+
+        /* --- Data Display Section --- */
+        .container {
+            padding: 40px 5%;
+        }
+
+        .track-header {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 30px;
+            background: var(--gray-light);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .album-art {
+            width: 200px;
+            height: 200px;
+            background: #ddd;
+            border-radius: 8px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .stat-label { font-size: 0.8rem; color: #666; display: block; }
+        .stat-value { font-weight: bold; color: var(--primary-orange); font-size: 1.2rem; }
+
+        /* --- Contribution Section --- */
+        .contribution-section {
+            margin-top: 50px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 15px;
+            border-bottom: 1px solid var(--gray-light);
+        }
+
+        th { background-color: #fff7f2; }
+
+        .contribute-btn {
+            background: transparent;
+            border: 2px solid var(--primary-orange);
+            color: var(--primary-orange);
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            float: right;
+            font-weight: bold;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #333;
+            color: white;
+            padding: 40px 5%;
+            margin-top: 100px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-bottom {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #555;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo">SonicStack</a>
+        <div class="nav-links">
+            <a href="#">Inventory</a>
+            <a href="#">Comparison</a>
+            <a href="#">Submit Data</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Decode the Sound</h1>
+        <p>Key, BPM, and the exact VSTs used in your favorite tracks.</p>
+        <div class="search-container">
+            <input type="text" placeholder="Search by song, artist, or producer...">
+            <button class="btn-main">Start Project</button>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="track-header">
+            <div class="album-art"></div>
+            <div>
+                <h2>Starboy</h2>
+                <p>The Weeknd ft. Daft Punk</p>
+                <div class="stats-grid">
+                    <div class="stat-card"><span class="stat-label">KEY</span><span class="stat-value">A Minor</span></div>
+                    <div class="stat-card"><span class="stat-label">BPM</span><span class="stat-value">186</span></div>
+                    <div class="stat-card"><span class="stat-label">ENERGY</span><span class="stat-value">58%</span></div>
+                </div>
+            </div>
+        </div>
+
+        <section class="contribution-section">
+            <button class="contribute-btn">+ Add Gear/Plugin Credit</button>
+            <h3>Production Stack (VSTs & Hardware)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Plugin/Instrument</th>
+                        <th>Type</th>
+                        <th>Contributor</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Xfer Serum</td>
+                        <td>Synth VST</td>
+                        <td>@SoundDesignPro</td>
+                        <td>Verified ✓</td>
+                    </tr>
+                    <tr>
+                        <td>Valhalla VintageVerb</td>
+                        <td>Reverb</td>
+                        <td>@ArtistDirect</td>
+                        <td>Pending</td>
+                    </tr>
+                    <tr>
+                        <td>Moog Sub 37</td>
+                        <td>Hardware Synth</td>
+                        <td>@StudioEngineer</td>
+                        <td>Verified ✓</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>Contact Us</h4>
+                <p>Email: support@sonicstack.com</p>
+                <p>Location: Dublin, Ireland</p>
+            </div>
+            <div>
+                <h4>Community</h4>
+                <p>Submission Guidelines</p>
+                <p>Verified Artist Program</p>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <p>Terms of Service</p>
+                <p>Privacy Policy</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 SonicStack Media. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
